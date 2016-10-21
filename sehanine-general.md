@@ -1,5 +1,7 @@
 # Sehanine Moonbow & Katamonism: General Lore/Headcanon
 <br/>
+[Home](https://github.com/Taekwondodo/dnd/wiki/Home)
+
 ### Sections
 ---
 * [Ideas for the Future](#general-ideas)
