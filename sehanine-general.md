@@ -84,6 +84,10 @@ The story of how a demon comes around to receive the Touch of Brass is going to 
 
 Which makes for an interesting character, as he as an Absolutely Lawful Chaotic Good alignment. He’s absolutely bound to the will of Sehanine, which to me manifests in a Lawful sort of behavior, however that obedience is expressed in Chaotic Good acts. That may not make sense, but point being that I feel there’s a difference b/t say what motivates Outhouse’s actions and this fellow’s given the circumstances. I’d say he would land somewhere between someone with free will like Outhouse and a celestial like one of Sehanine’s Angels. If we consider demons to be the opposite side of the same coin as angels though (which is a compelling argument), it’d probably make more sense for him to act as an angel would.
 
+Also, idea as of now is that Outhouse Barstool III learned blacksmithing from him. Would be cool if the design/construction of the armor he creates has some subtle demonic influences due to this. Ideas for ways the influence could be exhibited: 
+* Asymmetry
+* TBC, can't think of any more atm <.<
+
 #### Notes
 ---
 
