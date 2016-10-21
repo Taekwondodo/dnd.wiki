@@ -2,9 +2,19 @@
 
 ### Sections
 ---
+* [Ideas for the Future](#general-ideas)
 * [Sehanine and White Necromancy](#general-wn)
 * [The Naga](#general-naga)
 * [The Demon](#general-demon)
+
+<br/>
+
+<a name="general-ideas"></a>
+### Ideas for the Future
+
+It would be super BA if there was an Arch-Wizard/Druid/whatever on Tide who created golems (out of brass, naturally) that aided the troops. Some derivative of metal-mancy or something, idk. The picture is sick though. They’d have a protective crescent plate reminiscent of those the brass dragonflight are known for. This is talked about further in [Sehanine and White Necromancy](#general-wn). Note: Brass is made of copper and zinc.
+
+![Golem Example](https://github.com/Taekwondodo/dnd/blob/master/Images/golem_example.jpg "Idea for how the golems would look")
 
 <br/>
 
@@ -49,6 +59,8 @@ Apparently there are water naga, however they’re considered to be of neutral a
 <br/>
 <a name="general-demon"></a>
 ### The Demon
+
+![Demon Blacksmith](https://github.com/Taekwondodo/dnd/blob/master/Images/demon%20blacksmith.jpg "This fellow")
 
 This fellow is a demon that turns to follow Sehanine. Soul is tied to his weapon, and it slowly morphed from the sword on the left to the one he is holding, which is why it is (kinda) currently in the shape of a scythe (which we’re saying is a symbol of Sehanine). 
 
