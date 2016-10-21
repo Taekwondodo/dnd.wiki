@@ -38,16 +38,24 @@ Tauriel Kili, a female wood elf cleric, mother of 4 and what one might consider 
 
 Armolas then went on to explain that she had been given the gift of the elder of Sehanine, and as such was the first ever Elder. As is usual, it's getting late so Imma wrap it up. So Sehanine it presumably still experimenting on constructs, and any necromantic powers given to her followers are of course her white necromancy. The brass constructs created in modern-day Tide are the targets of the creator’s white necromancy, which are imbued with the spirits of the strongest spirits still in purgatory. And of course Baelnorns are a part of this white necromancy experimentation. Mona rests at what I suppose would be “the” temple of Sehanine on Tide, pretty much dormant unless his help is required. Rarely if ever speaks to the elder unless directed to by Sehanine or if the immediate circumstances call for it (like during a battle). He is pretty much how Sehanine would directly communicate with her followers if she so desired. For example, one of the few times he communicated with an elder was to describe the process of white necromancy and how it worked.
 
-
+<br/>
+<a name="general-naga"></a>
 ###The Naga
 
 Thematically they're like naga in the WoW universe, however for the sake of mechanics share most of their abilities with naga as they exist in the Monster Manual. I'm imagining the humanoids having arms and using weapons like in WoW, however they have beasts that look like the naga in faerun, AKA the snakes with human-like faces. They also have big bois that look like this. I like the term Proto-Naga for them. The more monstrous form that existed prior to them becoming more intelligent or w/e.
+
 Apparently there are water naga, however they’re considered to be of neutral alignment. I suppose just because a creature is neutral doesn’t mean they necessarily wouldn’t attack Tide. WoW’s naga are evil though, so idk. 
 
-The Demon
+<br/>
+<a name="general-demon"></a>
+### The Demon
+
 This fellow is a demon that turns to follow Sehanine. Soul is tied to his weapon, and it slowly morphed from the sword on the left to the one he is holding, which is why it is (kinda) currently in the shape of a scythe (which we’re saying is a symbol of Sehanine). 
+
 The story could be that his original god was like a demon god of blacksmithing, and he gains followers by promising them great weapons, however by touching the weapon they become bound to him. You could say something similar to what happened to Tooth happened to him, where he got the Touch of Brass and it competed with the blacksmith’s sway contained within the sword. His coloring does kinda look brassy, and the horns work well with the whole dragonflight thing. I also like how it works with the theme of the Jacob cycle in the Old Testament that “God can work through anyone, even someone as despicable as Jacob.” 
+
 The story of how a demon comes around to receive the Touch of Brass is going to be tricky to sell, however. Perhaps you could say that since the sword is kind of what “controls” the demon, the demon’s inclinations aren’t entirely his own. So if Sehanine can “control” the sword, which is simply a conduit, she can do the same to the demon that the blacksmith was doing. “Well doesn’t that make Sehanine bad like the blacksmith?” The headcanon is that via the nature of the weapon, the creature’s fate is forever tied to it after they choose to receive it, and nothing can be done about that. They sacrificed a portion of their free will for it. So if freeing them from the weapon’s hold isn’t an option, Sehanine would prefer his soul not be tied to the will of her nemesis. 
+
 Which makes for an interesting character, as he as an Absolutely Lawful Chaotic Good alignment. He’s absolutely bound to the will of Sehanine, which to me manifests in a Lawful sort of behavior, however that obedience is expressed in Chaotic Good acts. That may not make sense, but point being that I feel there’s a difference b/t say what motivates Outhouse’s actions and this fellow’s given the circumstances. I’d say he would land somewhere between someone with free will like Outhouse and a celestial like one of Sehanine’s Angels. If we consider demons to be the opposite side of the same coin as angels though (which is a compelling argument), it’d probably make more sense for him to act as an angel would.
 
 
