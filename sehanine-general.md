@@ -18,7 +18,7 @@ It would be super BA if there was an Arch-Wizard/Druid/whatever on Tide who crea
 
 <br/>
 
-<a name="sehanine-wn"></a>
+<a name="general-wn"></a>
 ### Sehanine and White Necromancy
 
 So the idea behind white necromancy as I see it is that instead of using the forces of life/death to force a dead creature back to life as an undead, you take a willing soul of the dead (usually from those waiting in w/e Sehanine’s purgatory is) to inhabit the entity you’re bringing to life. Depending on the intensity of the spell, the soul has varying levels of self-awareness and it determines how much the soul exhibits its own character/personality/memories/wevs.
