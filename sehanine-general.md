@@ -1,5 +1,5 @@
 # Sehanine Moonbow & Katamonism: General Lore/Headcanon
-
+<br/>
 ### Sections
 ---
 * [Ideas for the Future](#general-ideas)
@@ -23,7 +23,7 @@ It would be super BA if there was an Arch-Wizard/Druid/whatever on Tide who crea
 
 So the idea behind white necromancy as I see it is that instead of using the forces of life/death to force a dead creature back to life as an undead, you take a willing soul of the dead (usually from those waiting in w/e Sehanine’s purgatory is) to inhabit the entity you’re bringing to life. Depending on the intensity of the spell, the soul has varying levels of self-awareness and it determines how much the soul exhibits its own character/personality/memories/wevs.
 
-More to the point, Sehanine, as a Knowledge domain God, while despising the black arts of necromancy, understands necromancy is not inherently evil, and like all the different types of magic has great potential. As such, she oversees careful experimentation with white necromancy. One of the more powerful sides of WN Sehanine has experimented with is infusing the willing Souls of the Saved into golems. The experimentation Sehanine directly oversees never calls on those souls still seeking to be cleansed, like mortal clerics would. She offers the opportunity to a soul that has passed through the Moon Gate unto w/e heaven is for them. Generally offered to previous elders (or arbiters, idk yet) to continue to serve on the material plane even in the afterlife. Amongst those beyond the Moon Gate, the opportunity isn’t so much seen as a child receiving a present, but more akin to a parent having their shirt tugged by a crying child, frightened by a dog or some other mostly benign offense. Sehanine isn’t the child here, those on the material plane are, to be clear.
+More to the point, Sehanine, as a Knowledge domain God, while despising the black arts of necromancy, understands necromancy is not inherently evil, and like all the different types of magic has great potential. As such, she oversees careful experimentation with white necromancy. One of the more powerful sides of WN Sehanine has experimented with is infusing the willing Souls of the Saved *[\[wn1\]](#wn1)* into golems. The experimentation Sehanine directly oversees never calls on those souls still seeking to be cleansed, like mortal clerics would. She offers the opportunity to a soul that has passed through the Moon Gate unto w/e heaven is for them. Generally offered to previous elders (or arbiters, idk yet) to continue to serve on the material plane even in the afterlife. Amongst those beyond the Moon Gate, the opportunity isn’t so much seen as a child receiving a present, but more akin to a parent having their shirt tugged by a crying child, frightened by a dog or some other mostly benign offense. Sehanine isn’t the child here, those on the material plane are, to be clear.
 
 The first, and so far the only product of Sehanine’s direct experimentation with WN that has made its way to the material plane, is known as Mona Struere (Mona is the origin of the word for Moon, and Struere is the second half of the origin of the word for construct. So yes, Moon Construct). It is ancient, only a hundred or so millennia younger than Tide.
 
@@ -47,6 +47,10 @@ The inhabitants of Tide were of course taken back by this giant, heavenly-lookin
 Tauriel Kili, a female wood elf cleric, mother of 4 and what one might consider the unofficial matriarch of Tide, all of a sudden felt a divine warmth come over her body as the gargantuan construct that just before had beaten back an entire invasion force seemed to focus its gaze upon her. In her mind she heard the soothing, saintly voice of Armolas, briefly explaining what/who he is, his purpose, and Sehanine’s intentions with his existence. Sehanine had granted Tauriel the telepathic ability to Mona the same telepathic ability she has with all of her WN constructs. Mona then reached out, extending one of his giant fingers towards Tauriel, touching her upon the forehead. A shimmering crescent moon then materialized above her head, Tauriel immediately falling to the floor upon realizing the divine gift that she had just been bestowed. 
 
 Armolas then went on to explain that she had been given the gift of the elder of Sehanine, and as such was the first ever Elder. As is usual, it's getting late so Imma wrap it up. So Sehanine it presumably still experimenting on constructs, and any necromantic powers given to her followers are of course her white necromancy. The brass constructs created in modern-day Tide are the targets of the creator’s white necromancy, which are imbued with the spirits of the strongest spirits still in purgatory. And of course Baelnorns are a part of this white necromancy experimentation. Mona rests at what I suppose would be “the” temple of Sehanine on Tide, pretty much dormant unless his help is required. Rarely if ever speaks to the elder unless directed to by Sehanine or if the immediate circumstances call for it (like during a battle). He is pretty much how Sehanine would directly communicate with her followers if she so desired. For example, one of the few times he communicated with an elder was to describe the process of white necromancy and how it worked.
+
+#### Footnotes
+<a name="wn1"></a>
+wn1. As opposed to "souls of the damned"
 
 <br/>
 <a name="general-naga"></a>
