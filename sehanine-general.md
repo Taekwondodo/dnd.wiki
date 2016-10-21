@@ -23,11 +23,11 @@ It would be super BA if there was an Arch-Wizard/Druid/whatever on Tide who crea
 
 So the idea behind white necromancy as I see it is that instead of using the forces of life/death to force a dead creature back to life as an undead, you take a willing soul of the dead (usually from those waiting in w/e Sehanine’s purgatory is) to inhabit the entity you’re bringing to life. Depending on the intensity of the spell, the soul has varying levels of self-awareness and it determines how much the soul exhibits its own character/personality/memories/wevs.
 
-More to the point, Sehanine, as a Knowledge domain God, while despising the black arts of necromancy, understands necromancy is not inherently evil, and like all the different types of magic has great potential. As such, she oversees careful experimentation with white necromancy. One of the more powerful sides of WN Sehanine has experimented with is infusing the willing Souls of the Saved *[\[wn1\]](#wn1)* into golems. The experimentation Sehanine directly oversees never calls on those souls still seeking to be cleansed, like mortal clerics would. She offers the opportunity to a soul that has passed through the Moon Gate unto w/e heaven is for them. Generally offered to previous elders (or arbiters, idk yet) to continue to serve on the material plane even in the afterlife. Amongst those beyond the Moon Gate, the opportunity isn’t so much seen as a child receiving a present, but more akin to a parent having their shirt tugged by a crying child, frightened by a dog or some other mostly benign offense. Sehanine isn’t the child here, those on the material plane are, to be clear.
+More to the point, Sehanine, as a Knowledge domain God, while despising the black arts of necromancy, understands necromancy is not inherently evil, and like all the different types of magic has great potential. As such, she oversees careful experimentation with white necromancy. One of the more powerful sides of WN Sehanine has experimented with is infusing the willing Souls of the Saved *[\[wn1\]](#wn1)* <a name="wn1_r"></a> into golems. The experimentation Sehanine directly oversees never calls on those souls still seeking to be cleansed, like mortal clerics would. She offers the opportunity to a soul that has passed through the Moon Gate unto w/e heaven is for them. Generally offered to previous elders (or arbiters, idk yet) to continue to serve on the material plane even in the afterlife. Amongst those beyond the Moon Gate, the opportunity isn’t so much seen as a child receiving a present, but more akin to a parent having their shirt tugged by a crying child, frightened by a dog or some other mostly benign offense. Sehanine isn’t the child here, those on the material plane are, to be clear.
 
 The first, and so far the only product of Sehanine’s direct experimentation with WN that has made its way to the material plane, is known as Mona Struere (Mona is the origin of the word for Moon, and Struere is the second half of the origin of the word for construct. So yes, Moon Construct). It is ancient, only a hundred or so millennia younger than Tide.
 
-
+![Mona Struere](https://github.com/Taekwondodo/dnd/blob/master/Images/mona_struere.jpg "Replace the black with brass") *[\[wn2\]](#wn2)* <a name="wn2_r"></a>
 
 The design of Mona Struere isn’t a replicable one, not by mortal construction at least. If you thought it looked a bit “intense” for a construct that is because it was the first tampering Sehanine performed with WN. She worked on this for the millennia, failing over and over again trying to find a way to bring life to something lifeless without either siphoning the life force of the previous owner’s soul, or simply animating it like one might do with arcane magics. 
 
@@ -50,7 +50,11 @@ Armolas then went on to explain that she had been given the gift of the elder of
 
 #### Footnotes
 <a name="wn1"></a>
-wn1. As opposed to "souls of the damned"
+[wn1](#wn1_r). As opposed to "souls of the damned".
+<a name="wn2"></a>
+[wn2](#wn2_r). Instead of the black there would be brass.
+<a name="wn3"></a>
+[wn3](#wn3_r). Perhaps he should bestow the gift before the telepathic powers are granted?
 
 <br/>
 <a name="general-naga"></a>
