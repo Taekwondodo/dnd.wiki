@@ -24,7 +24,7 @@ their souls.
 </h5>  
 
 ---
-**Armor Class** 17 (natural armor)  
+**Armor Class** 18 (natural armor)  
 **Hit Points** 60 (8d8 + 24)  
 **Speed** 25 ft.
 
