@@ -133,8 +133,8 @@ Roll a d20 for each of the following tables to determine the allocation of the t
 
 
 The remaining ability scores are allocated at random with the monastic's strength and constitution not able
-to be lower than the base values. The lowest four abilty scores must be less than or equal 
-to 14, 12, 9, and 8, regardless of the random value.  
+to be lower than the base values. The lowest four ability scores must be less than or equal 
+to 14, 12, 9, and 8, regardless of the random values rolled.  
 
 For example, if you got the scores 18, 16, 16, 14, 12, 10, 
 and you ended up with a DEX of 18 and WIS of 16, then your INT, CHA, and STR must be the 3 lowest scores since 
