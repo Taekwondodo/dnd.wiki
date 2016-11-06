@@ -34,7 +34,7 @@ their souls.
 | 12 (+1) | 10 (+0) | 14 (+2) | 10 (+0) | 10 (+0) | 10 (+0) |
 
 ---
-**Damage Resistances** bludgeoning, piercing, and slashing
+**Damage Resistances** fire; bludgeoning, piercing, and slashing
 from nonmagical attacks that aren't adamantine  
 **Damage Immunities** divine, poison  
 **Condition Immunities** exhaustion, paralyzed, petrified,
@@ -143,19 +143,17 @@ these scores are capped to 14, 12, 9, and 8. Since the base STR for a monastic i
 
 It is possible for a soul to be fulfilling a Create Undead spell for the first time. While they did master 
 operating a skeleton or zombie via the Animate Dead spell, mastering a lesser monastic is much more challenging.
-Depending on how new the souls are there capabilities in the new body will need some practice. These souls are 
-given blessings to aid the transition.
+Depending on how new the souls are their capabilities in the new body might need some practice before they start to get the hang of it. These souls are given blessings to aid the transition.
 
 Roll a percentile dice, if the result is a 1, the monastic is affected by the following:
 
-&nbsp;&nbsp;&nbsp;&nbsp;***Rusty.*** The monastic's dexterity ability score is decreased by 2, to a minimum of 1. The monastic has 
-three luck points, to be used as if it had the Lucky feat.
+&nbsp;&nbsp;&nbsp;&nbsp;***Rusty.*** The monastic's dexterity ability score is decreased by 2, to a minimum of 1. The monastic has three luck points to be used as if it had the Lucky feat.
 
 **Determine Skills**
 
 ---
 
-The monastic has proficiency in one skill or tool and one subset of weapons. The tool or skill can be chosen at random by the DM, or
+The monastic has proficiency in one skill or tool and two subsets of weapons. The tool or skill can be chosen at random by the DM, or
 one can be chosen to fit the background of the monastic.
 
 All souls that can be chosen to be bound to a lesser monastic will be proficient with simple weapons and shields, however 
