@@ -183,3 +183,5 @@ Roll a d20 for each of the following tables to determine the monastic's weapon p
 | 2 - 4  | Hand Crossbow |
 | 5 - 12 | Heavy Crossbow |
 | 13 - 20 | Longbow |
+
+Note that there does exist some weapons in this chart with the ***Heavy*** trait, such as the Longbow. While in life the soul may have been able to effectively wield heavy weapons, a lesser monastic unfortunately is considered to be small in size, and as such are at disadvantage when doing so.
