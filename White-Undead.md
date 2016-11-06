@@ -13,9 +13,7 @@ Often referred to simply as constructors, those who craft golems to be used for 
 given the title of Trudector. As followers of 
 Sehanine Moonbow, they dedicate their lives in the pursuit
 of crafting the perfect golem, and granting vessels
-to the Souls of the Saved to aid in the absolution of
-their souls.
-
+to the Souls of the Saved to aid in their journey to absolution in the afterlife.
 <br/>
 
 ## **Lesser Brass Monastic** (Playing with perhaps Monastidron instead)
