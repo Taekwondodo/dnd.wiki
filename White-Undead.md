@@ -128,8 +128,8 @@ Roll a d20 for each of the following tables to determine the allocation of the t
 
 | d20 Result | Abilty Score | 
 | :--------: | :----------: |
-| 1          | Random Mental|
-| 2 - 20     | Constitution |
+| 1 - 5      | Random Mental|
+| 6 - 20     | Constitution |
 
 
 The remaining ability scores are allocated at random with the monastic's strength and constitution not able
