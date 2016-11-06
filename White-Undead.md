@@ -170,8 +170,8 @@ Roll a d20 for each of the following tables to determine the monastic's weapon p
 | 3 - 4  | Axe, 2h |
 | 5 - 6  | Mace, 1h |
 | 7 - 8  | Mace, 2h |
-| 9 - 10 | Spear, 1h |
-| 11 - 12 | Spear, 2h |
+| 9 - 10 | Thrown |
+| 11 - 12 | Polearm, 2h |
 | 13 - 18 | Sword, 1h |
 | 19 - 20 | Sword, 2h |
 
@@ -184,4 +184,4 @@ Roll a d20 for each of the following tables to determine the monastic's weapon p
 | 5 - 12 | Heavy Crossbow |
 | 13 - 20 | Longbow |
 
-Note that there does exist some weapons in this chart with the ***Heavy*** trait, such as the Longbow. While in life the soul may have been able to effectively wield heavy weapons, a lesser monastic unfortunately is considered to be small in size, and as such are at disadvantage when doing so.
+Note that there does exist some weapons in this chart with the ***Heavy*** trait, such as the Longbow. While in life the soul may have been able to effectively wield heavy weapons, a lesser monastic unfortunately is considered to be small in size, and as such are at disadvantage when doing so. A short bow may be better suited for one who in life was experienced with the longbow.
