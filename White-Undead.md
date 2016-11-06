@@ -75,7 +75,7 @@ one target.
 *Hit:* 8 (1d8 + 4) bludgeoning damage.
 
 A **lesser monastic**, generally, is a golem crafted by an aspiring
-trudector that has been imbued with an undead spirit
+trudector, and has been imbued with an undead spirit
 by a white necromantic Create Undead spell.
 
 ![Lesser_Example](https://github.com/Taekwondodo/dnd/blob/master/Pictures/lesser_monastic_example1_2.png "Lesser Monastics")
