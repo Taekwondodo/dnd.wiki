@@ -27,11 +27,14 @@ to the Souls of the Saved to aid in their journey to absolution in the afterlife
 **Speed** 25 ft.
 
 ---
+These are the monastic's base ability scores. For final scores see *Determining Monastic Skills & Ability Scores* below.
+
 | STR     | DEX     | CON     | INT     | WIS     | CHA     |  
 |:-------:|:-------:|:-------:|:-------:|:-------:|:-------:|
 | 12 (+1) | 10 (+0) | 14 (+2) | 10 (+0) | 10 (+0) | 10 (+0) |
 
 ---
+**Skills** see *Determining Monastic Skills & Ability Scores* below  
 **Damage Resistances** fire; bludgeoning, piercing, and slashing
 from nonmagical attacks that aren't adamantine  
 **Damage Immunities** divine, poison  
@@ -68,7 +71,7 @@ it has from it's time in life, death, and undeath.
 ### Actions
 
 ---
-***Multiattack.*** The monastic makes two slam attacks.
+***Multiattack.*** The monastic makes two slam attacks or 2 weapon attacks with which it is proficient.
 
 ***Slam.*** *Melee Weapon Attack:* +6 to hit, reach 5 ft., 
 one target.  
@@ -156,7 +159,6 @@ one can be chosen to fit the background of the monastic.
 
 All souls that can be chosen to be bound to a lesser monastic will be proficient with simple weapons and shields, however 
 the martial weapons they're proficient with are limited to the weapons that they were most familiar with in life.
-The monastic may use its multiattack action when attacking with a weapon with which they are proficient.
 
 Roll a d20 for each of the following tables to determine the monastic's weapon proficiencies. 
 
