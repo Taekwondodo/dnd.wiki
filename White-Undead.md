@@ -9,7 +9,7 @@ defined by their possesion of once inanimate
 objects.
 
 &nbsp;&nbsp;&nbsp;&nbsp;***Trudectors.*** 
-Often referred to as simply as constructors, those who craft golems to be used in white necromancy are 
+Often referred to simply as constructors, those who craft golems to be used for white necromancy are 
 given the title of Trudector. As followers of 
 Sehanine Moonbow, they dedicate their lives in the pursuit
 of crafting the perfect golem, and granting vessels
@@ -76,7 +76,7 @@ it has from it's time in life, death, and undeath.
 one target.  
 *Hit:* 8 (1d8 + 4) bludgeoning damage.
 
-A **lesser monastic**, generally, is a golem crafted by a novice 
+A **lesser monastic**, generally, is a golem crafted by an aspiring
 trudector that has been imbued with an undead spirit
 by a white necromantic Create Undead spell.
 
