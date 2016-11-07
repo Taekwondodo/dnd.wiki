@@ -48,7 +48,7 @@ but can't speak
 
 ---
 ***Aversion to Black Necromancy.*** If the monastic takes
-black necromantic damage, it has disadvantage on attack
+black necrotic damage, it has disadvantage on attack
 rolls and ability checks until the end of its next turn.
 
 ***Divine Absorption.*** Whenever the monastic is subjected
