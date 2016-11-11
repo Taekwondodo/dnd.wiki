@@ -19,7 +19,7 @@ to the Souls of the Saved to aid in their journey to absolution in the afterlife
 
 ## **Lesser Brass Monastic** (Playing with perhaps Monastidron instead)
 <h5>
-<p style="line-height: 0.0;">Small undead, chaotic good</p>
+<p style="line-height: 0.0;">Small undead construct, chaotic good</p>
 </h5>  
 
 ---
