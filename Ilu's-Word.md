@@ -1,10 +1,10 @@
 # Ilu's Word
 
-*Weapon (great sword), legendary (requires attunement)*
+*Weapon (great sword), legendary (requires attunement by a lawful good character)*
 
-This unassuming blade has an appearance similar to that of a flamberge, and is indistinguishable apart from a globule of blood suspended in a hole within the cross-guard of the blade. The blood is said to have once flowed within the body of the first Saint of Ilu.
+This unassuming blade has an appearance similar to that of a flamberge, and is indistinguishable apart from a globule of blood suspended in a hole within the cross-guard of the blade. The blood is said to have once flowed within the body of the first Saint of Ilu. Attunement i
 
-You gain a +1 bonus to attack and damage rolls made with this magic weapon, and it deals an extra 2d10 Thunder damage.  
+You gain a +3 bonus to attack and damage rolls made with this magic weapon, and it deals an extra 2d10 Thunder damage.  
 
 While attuned to this weapon, your Strength score changes to 17. If your Strength is already equal to or greater than 17, this property has no effect on you.
 
