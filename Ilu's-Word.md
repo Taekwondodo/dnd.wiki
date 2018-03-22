@@ -10,7 +10,7 @@ While attuned to this weapon, your Strength score changes to 17. If your Strengt
 
 &nbsp;&nbsp;&nbsp;&nbsp;***Material Transcendance.*** You can use an action to speak the weapon's key phrase and cast Invisibility on yourself. The sword can't be used this way again until the next dawn.
 
-&nbsp;&nbsp;&nbsp;&nbsp;***Blessed.*** Whenever you score a critical hit with this weapon, you can choose one of the following effects to occur: 
+&nbsp;&nbsp;&nbsp;&nbsp;***Moments of Grace.*** Whenever you score a critical hit with this weapon, you can choose one of the following effects to occur: 
 
 * ***Critical Likeness.*** Invisibility is cast on you.
 * ***Choir of Seraphim.*** Angelic music is heard in place of the normal thunder, and all enemies within 100 feet of you must succeed on a DC 10 Wisdom Save or be Charmed by you for the next 24 hours. Creatures Charmed in this way will not fight on your behalf.
