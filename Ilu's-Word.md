@@ -13,9 +13,9 @@ While attuned to this weapon, your Strength score changes to 17. If your Strengt
 &nbsp;&nbsp;&nbsp;&nbsp;***Moments of Grace.*** Whenever you score a critical hit with this weapon, you can choose one of the following effects to occur: 
 
 * ***Critical Likeness.*** Invisibility is cast on you.
-* ***Choir of Seraphim.*** Angelic music is heard in place of the normal thunder, and all enemies within 100 feet of you must succeed on a DC 10 Wisdom Save or be Charmed by you for the next 24 hours. Creatures Charmed in this way will not fight on your behalf.
+* ***Choir of Seraphim.*** Angelic music is heard in place of the weapon's normal thunder, and all enemies within 100 feet of you must succeed on a DC 10 Wisdom Save or be Charmed by you for the next 24 hours. Creatures Charmed in this way will not fight on your behalf.
 
-&nbsp;&nbsp;&nbsp;&nbsp;***Divine Awareness.*** In order to deal the killing blow to a rational creature, the wielder must succeed on a Wisdom saving throw (33), which is modified by your knowledge of the target and whether or not you desire to kill them.
+&nbsp;&nbsp;&nbsp;&nbsp;***Universal Awareness.*** In order to deal the killing blow to a rational creature, the wielder must succeed on a Wisdom saving throw (33), which is modified by your knowledge of the target and whether or not you desire to kill them.
 
 | Knowledge | Save Modifier |
 |:---------:|:-------------:|
