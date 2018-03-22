@@ -2,7 +2,7 @@
 
 *Weapon (great sword), legendary (requires attunement by a lawful good character)*
 
-This unassuming blade has an appearance similar to that of a flamberge, and is indistinguishable apart from a globule of blood suspended in a hole within the cross-guard of the blade. The blood is said to have once flowed within the body of the first Saint of Ilu. Attunement i
+This unassuming blade has an appearance similar to that of a flamberge, and is indistinguishable apart from a globule of blood suspended in a hole within it's cross-guard. The blood is said to have once flowed within the body of the first Saint of Ilu. Attunement i
 
 You gain a +3 bonus to attack and damage rolls made with this magic weapon, and it deals an extra 2d10 Thunder damage.  
 
