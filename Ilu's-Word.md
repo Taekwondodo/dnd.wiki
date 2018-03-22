@@ -2,7 +2,7 @@
 
 *Weapon (great sword), legendary (requires attunement by a lawful good character)*
 
-This unassuming blade has an appearance similar to that of a flamberge, and is indistinguishable apart from a globule of blood suspended in a hole within its cross-guard. The blood is said to have once flowed within the body of the first Saint of Ilu. Attunement i
+This unassuming blade has an appearance similar to that of a flamberge, and is indistinguishable apart from a globule of blood suspended in a hole within its cross-guard. The blood is said to have once flowed within the body of the first Saint of Ilu. Attunement is concluded by a recitation of Ilu's Breath, the archetypal prayer of Ilu, which must be known by the character attempting to attune.
 
 You gain a +3 bonus to attack and damage rolls made with this magic weapon, and it deals an extra 2d10 Thunder damage.  
 
@@ -15,7 +15,7 @@ While attuned to this weapon, your Strength score changes to 17. If your Strengt
 * ***Critical Likeness.*** Invisibility is cast on you.
 * ***Choir of Seraphim.*** Angelic music is heard in place of the weapon's normal thunder, and all enemies within 100 feet of you must succeed on a DC 10 Wisdom save or be Charmed by you for the next 24 hours. Creatures Charmed in this way will not fight on your behalf.
 
-&nbsp;&nbsp;&nbsp;&nbsp;***Universal Awareness.*** In order to deal the killing blow to a rational creature, the wielder must succeed on a Wisdom saving throw (33), which is modified by your knowledge of the target and whether or not you desire to kill them.
+&nbsp;&nbsp;&nbsp;&nbsp;***Universal Awareness.*** In order to deal the killing blow to a rational creature, the wielder must succeed on a DC 33 Wisdom saving throw, which is modified by your knowledge of the target and whether or not you desire to kill them.
 
 | Knowledge | Save Modifier |
 |:---------:|:-------------:|
