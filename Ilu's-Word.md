@@ -1,0 +1,37 @@
+# Ilu's Word
+
+*Weapon (Great Sword), legendary (requires attunement)*
+
+This unassuming blade has an appearance similar to that of a flamberge, and is indistinguishable apart from a globule of blood suspended in a hole within the cross-guard of the blade. The blood is said to have once flowed within the body of the first Saint of Ilu.
+
+You gain a +1 bonus to attack and damage rolls made with this magic weapon, and it deals an extra 2d10 Thunder damage.  
+
+While attuned to this weapon, your Strength score changes to 17. If your Strength is already equal to or greater than 17, this property has no effect on you.
+
+&nbsp;&nbsp;&nbsp;&nbsp;***Material Transcendance.*** You can use an action to speak the weapon's key phrase and cast Invisibility on yourself. The sword can't be used this way again until the next dawn.
+
+&nbsp;&nbsp;&nbsp;&nbsp;***Blessed.*** Whenever you score a critical hit with this weapon, you can choose one of the following effects to occur: 
+
+* ***Critical Likeness.*** Invisibility is cast on you.
+* ***Choir of Seraphim.*** Angelic music is heard in place of the normal thunder, and all enemies within 100 feet of you must succeed on a DC 10 Wisdom Save or be Charmed by you for the next 24 hours. Creatures Charmed in this way will not fight on your behalf.
+
+&nbsp;&nbsp;&nbsp;&nbsp;***Divine Awareness.*** In order to deal the killing blow to a rational creature, the wielder must succeed on a Wisdom saving throw (33), which is modified by your knowledge of the target and whether or not you desire to kill them.
+
+| Knowledge | Save Modifier |
+|:---------:|:-------------:|
+| Surface-Level (Possibly strangers, knowledge is scarce beyond physicality)                   | 0 |
+| Shallow       (You have secondhand knowledge of the target, likely from 3rd parties)         | -7 |
+| Deep          (You have intimate knowledge of the target, likely good friends at some point) | -14 |
+| Expert        (You could write a nuanced biography of the target)                            | -21 |
+
+|Desire to Kill? | Save Modifier|
+|:--------------:|:------------:|
+| Yes            | +7           |
+| No             | -7           |
+
+<br/>
+
+*"Deserves it! I daresay he does. Many that live deserve death. And some that die deserve life. Can you give it to them? Then do not be too eager to deal out death in judgement. For even the very wise cannot see all ends."
+\- Gandalf in The Shadow of the Past*
+
+
