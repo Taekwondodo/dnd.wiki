@@ -1,6 +1,6 @@
 # Ilu's Word
 
-*Weapon (Great Sword), legendary (requires attunement)*
+*Weapon (great sword), legendary (requires attunement)*
 
 This unassuming blade has an appearance similar to that of a flamberge, and is indistinguishable apart from a globule of blood suspended in a hole within the cross-guard of the blade. The blood is said to have once flowed within the body of the first Saint of Ilu.
 
@@ -28,6 +28,8 @@ While attuned to this weapon, your Strength score changes to 17. If your Strengt
 |:--------------:|:------------:|
 | Yes            | +7           |
 | No             | -7           |
+
+If the desire of the PC to kill is of some contention, the DM can employ a Wisdom Save to determine the character's resolve.
 
 <br/>
 
