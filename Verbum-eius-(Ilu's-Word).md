@@ -1,4 +1,4 @@
-# Ilu's Word
+# Verbum eius (Ilu's Word)
 
 *Weapon (great sword), legendary (requires attunement by a lawful good character)*
 
