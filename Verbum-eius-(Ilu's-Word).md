@@ -40,7 +40,7 @@ If the desire of the PC to kill is of some contention, the DM can employ a Wisdo
 
 **Hidden Property**
 
-&nbsp;&nbsp;&nbsp;&nbsp; ***Omniscience.*** A creature who intentionally circumvents ***Universal Awareness*** to kill a target they used *Verbum eius* in combat against (For example, killing an unconscious target with another weapon), takes a stacking -1 attack roll debuff when wielding Verbum eius. 
+&nbsp;&nbsp;&nbsp;&nbsp; ***Omniscience.*** A creature who intentionally circumvents ***Universal Awareness*** to kill a target they used *Verbum eius* in combat against (For example, killing an unconscious target with another weapon, or having someone else deliver the final blow), takes a stacking -1 attack roll debuff when wielding Verbum eius. 
 
 
 
