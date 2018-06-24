@@ -1,6 +1,6 @@
 # Verbum eius (Ilu's Word)
 
-*Weapon (Maul), legendary (requires attunement by a lawful good character)*
+*Weapon (Maul), legendary (requires attunement by a good character)*
 
 This maul has a warpick on one side, and a hammer on the other. The maul is unassuming apart from a globule of blood suspended in a hole within its cross-guard. The blood is said to have once flowed within the body of the first Saint of Ilu. Attunement is concluded by a recitation of Ilu's Breath, the archetypal prayer of Ilu, which must be known by the character attempting to attune. A killing blow with this weapon is exclusively dealt with the warpick side of the hammer, otherwise the hammer side is used.
 
