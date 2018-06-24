@@ -2,7 +2,7 @@
 
 *Weapon (great sword), legendary (requires attunement by a lawful good character)*
 
-![Verbum eius](/path/to/img.jpg "Optional title")
+![Verbum eius](dnd/Images/Verbum eius.png "Optional title")
 
 This unassuming blade has an appearance similar to that of a flamberge, and is indistinguishable apart from a globule of blood suspended in a hole within its cross-guard. The blood is said to have once flowed within the body of the first Saint of Ilu. Attunement is concluded by a recitation of Ilu's Breath, the archetypal prayer of Ilu, which must be known by the character attempting to attune.
 
