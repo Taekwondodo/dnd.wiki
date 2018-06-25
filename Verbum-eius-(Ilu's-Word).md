@@ -2,7 +2,7 @@
 
 *Weapon (Maul), legendary (requires attunement by a good character)*
 
-This maul has a warpick on one side, and a hammer on the other. The maul is unassuming apart from a globule of blood suspended in a hole within the middle of it's head. The blood is said to have once flowed within the body of the first Saint of Ilu. Attunement is concluded by a recitation of Ilu's Breath, the archetypal prayer of Ilu, which must be known by the character attempting to attune, at which point they are attuned for life. A killing blow with this weapon is exclusively dealt with the warpick side of the hammer, otherwise the hammer side is used.
+This maul has a warpick on one side, and a hammer on the other. The maul is unassuming apart from a globule of blood suspended in a hole within the middle of it's head. The blood is said to have once flowed within the body of the first Saint of Ilu. Attunement is concluded by a recitation of Ilu's Breath, the archetypal prayer of Ilu, which must be known by the character attempting to attune, at which point they are attuned for life. A killing blow with this weapon is exclusively dealt with the warpick side of the weapon, otherwise the hammer side is used.
 
 ![Verbum eius](https://github.com/Taekwondodo/dnd/blob/master/Images/Verbum%20eius.png)
 
