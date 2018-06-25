@@ -17,7 +17,7 @@ While attuned to this weapon, your Strength score changes to 17. If your Strengt
 * ***Critical Likeness.*** Invisibility is cast on you.
 * ***Choir of Seraphim.*** Angelic music is heard in place of the weapon's normal thunder, and all enemies within 100 feet of you must succeed on a DC 10 Wisdom save or be Charmed by you for the next 24 hours. Creatures Charmed in this way will only fight in self preservation.
 
-&nbsp;&nbsp;&nbsp;&nbsp;***Universal Awareness.*** In order to deal the killing blow to a rational creature, the wielder must succeed on a DC 33 Wisdom saving throw, which is modified by your knowledge of the target and whether or not you desire to kill them.
+&nbsp;&nbsp;&nbsp;&nbsp;***Universal Awareness.*** In order to deal the killing blow to a rational creature (Generally humanoid), the wielder must succeed on a DC 33 Wisdom saving throw, which is modified by your knowledge of the target and whether or not you desire to kill them.
 
 | Knowledge | Save Modifier |
 |:---------:|:-------------:|
