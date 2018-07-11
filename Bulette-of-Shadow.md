@@ -1,0 +1,33 @@
+# Werebullete
+
+**medium humanoid (Large in bulette or hybrid form), neutral evil**  
+**Armor Class** 12 (in humanoid form, 18 in bulette or hybrid form)  
+**Hit Points** 94 (9d10+45)  
+**Speed** 60 ft., (burrow 30 ft. in hybrid form, 60 ft. in bulette form)
+
+|  STR  |  DEX  |  CON  | INT  | WIS  | CHA  |
+|:-----:|:-----:|:-----:|:----:|:----:|:----:|
+|19 (+4)|16 (+3)|21 (+5)|2 (-4)|10 (0)|5 (-3)|
+
+**Skills** Perception +6, Stealth +11  
+**Damage Immunities** bludgeoning, piercing, and slashing damage from nonmagical weapons that aren't silvered  
+**Languages** Common (can't speak in bulette form)  
+**Damage Resistance** cold  
+**Senses** darkvision 60 ft., tremorsense 60 ft.  
+**Challenge** 7 
+
+***Shapechanger*** The werebulette can use its action to polymorph into a wolf-humanoid hybrid or into a wolf, or back into its true form, which is humanoid. It's statistics, other than its AC, are the same in each form, except for its size which is large in hybrid and bullete form. Any equipment it is wearing or carrying isn't transformed. It reverts to its true form if it dies.  
+***Standing Leap.*** The bulette's long jump is up to 30 ft. and its high jump is up to 15 ft, with or without a running start.  
+***Shadow Blend.*** In any conditions other than full daylight, the bulette can disappear into the shadows, as if under the spell Greater Invisibility. Artificial illumination such as *light* or *continual flame* does not negate this ability, but a *daylight* spell will.
+
+**Actions**
+
+***Multiattack (Humanoid or Hybrid Form Only).*** The werebulette makes two attacks: one with its bite and one with its fists or maul.
+
+***Bite. (Bulette or Hybrid Form Only)*** Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit 30 (4d12 + 4) piercing damage. If the target is a humanoid, it must succeed on a DC 15 Constitution saving throw or be cursed with werebulette lycanthropy
+
+***Fists (Hybrid Form Only).*** Melee Weapon Attack: +7 to hit, reach 5 ft. one creature. Hit: 22 (4d8 + 4) bludgeoning damage.
+
+***Maul (Human Form Only).*** Melee Weapon Attack: +7 to hit, reach 5 ft. Hit: 10 (1d12 + 4) bludgeoning damage.
+
+***Deadly Leap. (Bulette or Hybrid Form Only)*** If the werebulette jumps at least 15 ft. as part of its movement, it can then use this action to land on its feet in a space that contains one or more other creatures. Each of those creatures must succeed on a DC 16 Strength or Dexterity saving throw (target’s choice) or be knocked prone and take 14 (3d6 + 4) bludgeoning damage plus 14 (3d6 + 4) slashing damage. On a successful save, the creature takes only half the damage, isn’t knocked prone, and is pushed 5 ft. out of the bulette’s space into an unoccupied space of the creature’s choice. If no unoccupied space is within range, the creature instead falls prone in the bulette’s space.
