@@ -7,7 +7,7 @@
 
 |  STR  |  DEX  |  CON  | INT  | WIS  | CHA  |
 |:-----:|:-----:|:-----:|:----:|:----:|:----:|
-|23 (+6)|16 (+3)|21 (+5)|2 (-4)|10 (0)|5 (-3)|
+|23 (+6)|16 (+3)|21 (+5)|10 (0)|10 (0)|13 (+1)|
 
 **Skills** Perception +6, Stealth +11  
 **Damage Immunities** bludgeoning, piercing, and slashing damage from nonmagical weapons that aren't silvered  
