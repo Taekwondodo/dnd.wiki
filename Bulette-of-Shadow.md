@@ -26,11 +26,11 @@
 
 ***Multiattack. (Humanoid or Hybrid Form Only)*** The werebulette makes two attacks: Bite and Deadly Leap can only be used once per turn.
 
-***Bite. (Bulette or Hybrid Form Only)*** Melee Weapon Attack: +9 to hit, reach 5 ft., one target. Hit 35 (4d12 + 9) piercing damage. If the target is a humanoid, it must succeed on a DC 15 Constitution saving throw or be cursed with werebulette lycanthropy
+***Bite. (Bulette or Hybrid Form Only)*** Melee Weapon Attack: +14 to hit, reach 5 ft., one target. Hit 35 (4d12 + 9) piercing damage. If the target is a humanoid, it must succeed on a DC 15 Constitution saving throw or be cursed with werebulette lycanthropy
 
-***Fists. (Hybrid Form Only).*** Melee Weapon Attack: +9 to hit, reach 5 ft. one creature. Hit: 27 (4d8 + 9) bludgeoning damage. If two fist attacks are landed on the same target in a round, the target must make a DC 21 Constitution saving throw or be stunned until the end of its next turn.  
+***Fists. (Hybrid Form Only).*** Melee Weapon Attack: +14 to hit, reach 5 ft. one creature. Hit: 27 (4d8 + 9) bludgeoning damage. If two fist attacks are landed on the same target in a round, the target must make a DC 21 Constitution saving throw or be stunned until the end of its next turn.  
 
-***Maul. (Human or Hybrid Form Only).*** Melee Weapon Attack: +9 to hit, reach 5 ft. Hit: 15 (1d12 + 9) bludgeoning damage.
+***Maul. (Human or Hybrid Form Only).*** Melee Weapon Attack: +14 to hit, reach 5 ft. Hit: 15 (1d12 + 9) bludgeoning damage.
 
 ***Deadly Leap. (Bulette or Hybrid Form Only)*** If the werebulette jumps at least 15 ft. as part of its movement, it can then use this action to land on its feet in a space that contains one or more other creatures. Each of those creatures must succeed on a DC 18 Strength or Dexterity saving throw (target’s choice) or be knocked prone and take 10 (3d6) bludgeoning damage plus 10 (3d6) slashing damage initially, and again for every additional 30 ft. the werebulette jumped. On a successful save, the creature takes only half the damage, isn’t knocked prone, and is pushed 5 ft. out of the werebulette’s space into an unoccupied space of the creature’s choice. If no unoccupied space is within range, the creature instead falls prone in the werebulette’s space.
 
