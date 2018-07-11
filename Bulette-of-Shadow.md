@@ -18,20 +18,20 @@
 **Challenge** 15 (13,000 XP) 
 
 ***Shapechanger.*** The werebulette can use its action to polymorph into a bulette-humanoid hybrid or into a bulette, or back into its true form, which is humanoid. It's statistics, other than its AC, are the same in each form, except for its size which is large in hybrid and bulette form. Any equipment it is wearing or carrying isn't transformed. It reverts to its true form if it dies.  
-***Standing Leap.*** The bulette's long jump is up to 30 ft. and its high jump is up to 15 ft, with or without a running start.  
-***Burrowing Leap.*** If the werebulette burrows at least 15 ft. immediately prior to jumping, it's jump length is quadrupled.  
-***Shadow Blend.*** In any conditions other than full daylight, the bulette can disappear into the shadows, as if under the spell Greater Invisibility. Artificial illumination such as *light* or *continual flame* does not negate this ability, but a *daylight* spell will.
+***Standing Leap. (Bulette or Hybrid Form Only).*** The werebulette's long jump is up to 60 ft. and its high jump is up to 30 ft, with or without a running start.  
+***Burrowing Leap. (Bulette or Hybrid Form Only)*** If the werebulette burrows at least 15 ft. immediately prior to jumping, its jump distance is quadrupled.  
+***Shadow Blend.*** In any conditions other than full daylight, the bulette can disappear into the shadows, as if under the spell Invisibility. Artificial illumination such as *light* or *continual flame* does not negate this ability, but a *daylight* spell will.
 
 **Actions**
 
-***Multiattack. (Humanoid or Hybrid Form Only).*** The werebulette makes two attacks: Bite and Deadly Leap can only be used once per turn.
+***Multiattack. (Humanoid or Hybrid Form Only)*** The werebulette makes two attacks: Bite and Deadly Leap can only be used once per turn.
 
-***Bite. (Bulette or Hybrid Form Only)*** Melee Weapon Attack: +9 to hit, reach 5 ft., one target. Hit 30 (4d12 + 4) piercing damage. If the target is a humanoid, it must succeed on a DC 15 Constitution saving throw or be cursed with werebulette lycanthropy
+***Bite. (Bulette or Hybrid Form Only)*** Melee Weapon Attack: +9 to hit, reach 5 ft., one target. Hit 35 (4d12 + 9) piercing damage. If the target is a humanoid, it must succeed on a DC 15 Constitution saving throw or be cursed with werebulette lycanthropy
 
-***Fists. (Hybrid Form Only).*** Melee Weapon Attack: +9 to hit, reach 5 ft. one creature. Hit: 22 (4d8 + 4) bludgeoning damage.
+***Fists. (Hybrid Form Only).*** Melee Weapon Attack: +9 to hit, reach 5 ft. one creature. Hit: 27 (4d8 + 9) bludgeoning damage. If two fist attacks are landed on the same target in a round, the target must make a DC 21 Constitution saving throw or be stunned until the end of its next turn.  
 
-***Maul. (Human or Hybrid Form Only).*** Melee Weapon Attack: +9 to hit, reach 5 ft. Hit: 10 (1d12 + 9) bludgeoning damage.
+***Maul. (Human or Hybrid Form Only).*** Melee Weapon Attack: +9 to hit, reach 5 ft. Hit: 15 (1d12 + 9) bludgeoning damage.
 
-***Deadly Leap. (Bulette or Hybrid Form Only)*** If the werebulette jumps at least 15 ft. as part of its movement, it can then use this action to land on its feet in a space that contains one or more other creatures. Each of those creatures must succeed on a DC 18 Strength or Dexterity saving throw (target’s choice) or be knocked prone and take 14 (3d6 + 4) bludgeoning damage plus 14 (3d6 + 4) slashing damage. On a successful save, the creature takes only half the damage, isn’t knocked prone, and is pushed 5 ft. out of the bulette’s space into an unoccupied space of the creature’s choice. If no unoccupied space is within range, the creature instead falls prone in the bulette’s space.
+***Deadly Leap. (Bulette or Hybrid Form Only)*** If the werebulette jumps at least 15 ft. as part of its movement, it can then use this action to land on its feet in a space that contains one or more other creatures. Each of those creatures must succeed on a DC 18 Strength or Dexterity saving throw (target’s choice) or be knocked prone and take 30 (6d6 + 9) bludgeoning damage plus 30 (6d6 + 9) slashing damage. On a successful save, the creature takes only half the damage, isn’t knocked prone, and is pushed 5 ft. out of the bulette’s space into an unoccupied space of the creature’s choice. If no unoccupied space is within range, the creature instead falls prone in the bulette’s space.
 
 
