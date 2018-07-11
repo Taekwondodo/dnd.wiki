@@ -1,7 +1,7 @@
 # Werebullete (Shadow)
 
-**Medium humanoid (Large in Bulette or Hybrid form), Neutral Evil**  
-**Armor Class** 12 (in humanoid form, 18 in Bulette or Hybrid form)  
+**Medium humanoid (human, shapechanger), Neutral Evil**  
+**Armor Class** 12 (in humanoid form, 18 in Bulette and Hybrid forms)  
 **Hit Points** 247 (15d20+90)  
 **Speed** 60 ft., (burrow 30 ft. in hybrid form, 60 ft. in bulette form)
 
@@ -17,7 +17,7 @@
 **Senses** darkvision 60 ft., tremorsense 60 ft.  
 **Challenge** 15 (13,000 XP) 
 
-***Shapechanger.*** The werebulette can use its action to polymorph into a bulette-humanoid hybrid or into a bulette, or back into its true form, which is humanoid. It's statistics, other than its AC, are the same in each form, except for its size which is large in hybrid and bulette form. Any equipment it is wearing or carrying isn't transformed. It reverts to its true form if it dies.  
+***Shapechanger.*** The werebulette can use its action to polymorph into a Large bulette-humanoid hybrid or into a Large bulette, or back into its true form, which is humanoid. It's statistics, other than its AC, are the same in each form. Any equipment it is wearing or carrying isn't transformed. It reverts to its true form if it dies.  
 ***Standing Leap. (Bulette or Hybrid Form Only).*** The werebulette's long jump is up to 60 ft. and its high jump is up to 30 ft, with or without a running start.  
 ***Burrowing Leap. (Bulette or Hybrid Form Only)*** If the werebulette burrows at least 15 ft. as part of its movement immediately prior to jumping, its jump distance is quadrupled.  
 ***Shadow Blend.*** In any conditions other than full daylight, the bulette can disappear into the shadows, as if under the spell Invisibility. Artificial illumination such as *light* or *continual flame* does not negate this ability, but a *daylight* spell will.
