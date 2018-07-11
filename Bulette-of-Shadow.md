@@ -24,7 +24,7 @@
 
 **Actions**
 
-***Multiattack. (Humanoid or Hybrid Form Only)*** The werebulette makes two attacks: Bite and Deadly Leap can only be used once per turn.
+***Multiattack. (Humanoid or Hybrid Form Only)*** The werebulette makes two attacks: Only one can be made with the bite and maul, both can be made with its fists.
 
 ***Bite. (Bulette or Hybrid Form Only)*** Melee Weapon Attack: +14 to hit, reach 5 ft., one target. Hit 35 (4d12 + 9) piercing damage. If the target is a humanoid, it must succeed on a DC 15 Constitution saving throw or be cursed with werebulette lycanthropy
 
