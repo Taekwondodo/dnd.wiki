@@ -1,7 +1,7 @@
-# Werebullete
+# Werebullete (Shadow)
 
-**medium humanoid (Large in bulette or hybrid form), neutral evil**  
-**Armor Class** 12 (in humanoid form, 18 in bulette or hybrid form)  
+**Medium humanoid (Large in Bulette or Hybrid form), Neutral Evil**  
+**Armor Class** 12 (in humanoid form, 18 in Bulette or Hybrid form)  
 **Hit Points** 94 (9d10+45)  
 **Speed** 60 ft., (burrow 30 ft. in hybrid form, 60 ft. in bulette form)
 
@@ -22,12 +22,14 @@
 
 **Actions**
 
-***Multiattack (Humanoid or Hybrid Form Only).*** The werebulette makes two attacks: one with its bite and one with its fists or maul.
+***Multiattack. (Humanoid or Hybrid Form Only).*** The werebulette makes two attacks: one with its bite and one with its fists or maul.
 
 ***Bite. (Bulette or Hybrid Form Only)*** Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit 30 (4d12 + 4) piercing damage. If the target is a humanoid, it must succeed on a DC 15 Constitution saving throw or be cursed with werebulette lycanthropy
 
-***Fists (Hybrid Form Only).*** Melee Weapon Attack: +7 to hit, reach 5 ft. one creature. Hit: 22 (4d8 + 4) bludgeoning damage.
+***Fists. (Hybrid Form Only).*** Melee Weapon Attack: +7 to hit, reach 5 ft. one creature. Hit: 22 (4d8 + 4) bludgeoning damage.
 
-***Maul (Human or Hybrid Form Only).*** Melee Weapon Attack: +7 to hit, reach 5 ft. Hit: 10 (1d12 + 4) bludgeoning damage.
+***Maul. (Human or Hybrid Form Only).*** Melee Weapon Attack: +7 to hit, reach 5 ft. Hit: 10 (1d12 + 4) bludgeoning damage.
 
 ***Deadly Leap. (Bulette or Hybrid Form Only)*** If the werebulette jumps at least 15 ft. as part of its movement, it can then use this action to land on its feet in a space that contains one or more other creatures. Each of those creatures must succeed on a DC 16 Strength or Dexterity saving throw (target’s choice) or be knocked prone and take 14 (3d6 + 4) bludgeoning damage plus 14 (3d6 + 4) slashing damage. On a successful save, the creature takes only half the damage, isn’t knocked prone, and is pushed 5 ft. out of the bulette’s space into an unoccupied space of the creature’s choice. If no unoccupied space is within range, the creature instead falls prone in the bulette’s space.
+
+
