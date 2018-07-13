@@ -16,7 +16,7 @@ You gain a +2 bonus to attack and damage rolls made with this magic weapon.
 
 **Hidden Properties.**  
 
-&nbsp;&nbsp;&nbsp;&nbsp;***Hex of Six.*** When attuned to, satisfies the first requirement, **Dexterity** for the Hex of Six.
+&nbsp;&nbsp;&nbsp;&nbsp;***Hex of Six.*** When attuned to, satisfies the first requirement, **Dexterity**, for the Hex of Six.
 
 
 
