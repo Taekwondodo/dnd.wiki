@@ -6,7 +6,7 @@ This pair of fist weapons have long, bladed claws that extend from each of the f
 
 You gain a +2 bonus to attack and damage rolls made with this magic weapon.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;***Masterwork of the Hexblade.*** This weapon magically alters its size to fit the wielder when attuned to. This weapon doesn't account against the number of magical items you can attune to.  
+&nbsp;&nbsp;&nbsp;&nbsp;***Masterwork of the Hexblade.*** This weapon magically alters its size to fit the wielder when attuned to and doesn't account against the number of magical items you can attune to.  
 
 &nbsp;&nbsp;&nbsp;&nbsp;***Savage Rampage.*** When the wielder reduces a creature to 0 hit points with this weapon on its turn, they can take another action as if under the effect of Action Surge.
 
