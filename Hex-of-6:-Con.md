@@ -5,6 +5,8 @@ Weapon (dagger), legendary (requires attuenment)
 
 This dagger has a concave ridge that runs along both sides of the blade that lead to a hole in the top of handle. This hole is an opening to a hollow chamber in the handle, meant to hold the blood sacrifice necessary to use ***Bind***.  
 
+&nbsp;&nbsp;&nbsp;&nbsp;***Masterwork of the Hexblade.*** This weapon magically alters its size to fit the wielder when attuned to.
+
 &nbsp;&nbsp;&nbsp;&nbsp;***Sacrificial Rite.*** Attuning to this item uses all attunement slots the wielder has (currently in use or not), and all spellcasting abilities, innate or otherwise, are rendered inert until the bound creature is released. 
 
 ***Bind.*** Using an action you speak the name of a creature you wish to bind to your service. The creature must have a hit point total less than your own and which has a CR less than your own CR or level. You then use Aberth to sacrifice a number of hit points equal to the total of the named creature, at which point the creature appears in an unoccupied space 20 ft. from the wielder. These hit point cannot be regained by any means until the creature is released from ***Bind***, and temporary hit points cannot be sacrificed nor can they be included in determining your total hit points. The summoned creature is friendly to you and your companions. Roll initiative for the summoned creature, which has its own turns.
